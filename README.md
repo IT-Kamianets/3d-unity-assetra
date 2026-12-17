@@ -6,11 +6,23 @@ needs in `assetra.json`, Assetra fills them, and the filled models come back int
 
 ## Install
 
-Package Manager → *Add package from git URL*:
+In Unity open Window > Package Manager > + > Add package from git URL and enter the URL with the version tag:
 
+```text
+https://github.com/IT-Kamianets/3d-unity-assetra.git#v<version>
 ```
-https://github.com/IT-Kamianets/3d-unity-assetra.git
+
+or add it to `Packages/manifest.json` of the game (pin a tag, never a branch):
+
+```json
+{
+  "dependencies": {
+    "com.itkamianets.3d-unity-assetra": "https://github.com/IT-Kamianets/3d-unity-assetra.git#v0.3.0"
+  }
+}
 ```
+
+The versions are the tags `v0.3.0`, `v0.4.0` and so on, listed on the [releases page](https://github.com/IT-Kamianets/3d-unity-assetra/releases) with their changelog. Unity needs 6000.6 or newer.
 
 ## What it does
 
