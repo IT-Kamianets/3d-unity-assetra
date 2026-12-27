@@ -2,7 +2,7 @@
   "name": "com.itkamianets.3d-unity-assetra",
   "displayName": "3D Assetra",
   "version": "0.3.0",
-  "unity": "6000.6",
+  "unity": "6000.7",
   "description": "Browse, import and publish 3D models of Assetra (assetra.itkamianets.com) from any Unity game.",
   "keywords": ["assetra", "3d", "assets"],
   "license": "MIT",

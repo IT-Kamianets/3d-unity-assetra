@@ -5,7 +5,7 @@ models shared between games. The game lists the models it needs in `assetra.json
 models come back into the game. It is an Editor tool plus a REST client. Namespaces `WebArt.Assetra` (Runtime) and
 `WebArt.Assetra.Editor`; assemblies `WebArt.Assetra.Runtime`, `WebArt.Assetra.Editor` (Editor only, references
 Runtime) and `WebArt.Assetra.Tests.Editor`. Needs `com.unity.nuget.newtonsoft-json` and
-`com.unity.modules.unitywebrequest`; it depends on no other engine package. Unity 6000.6. Version in `package.json`.
+`com.unity.modules.unitywebrequest`; it depends on no other engine package. Unity 6000.7. Version in `package.json`.
 
 ## Public API by file
 
@@ -51,7 +51,7 @@ Runtime) and `WebArt.Assetra.Tests.Editor`. Needs `com.unity.nuget.newtonsoft-js
 
 CI does not run Unity (no license): C# is not compiled and `Tests/` do not run there. CI checks the changeset,
 `package.json`, the `.meta` pairs and the release step. The package has not been tried against the live API with a
-real Google sign-in. Compile and run the Test Runner (EditMode) in Unity 6000.6 before opening a pull request and
+real Google sign-in. Compile and run the Test Runner (EditMode) in Unity 6000.7 before opening a pull request and
 say so in it.
 
 ## Releasing
