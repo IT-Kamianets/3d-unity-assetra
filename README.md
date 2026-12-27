@@ -22,7 +22,7 @@ or add it to `Packages/manifest.json` of the game (pin a tag, never a branch):
 }
 ```
 
-The versions are the tags `v0.3.0`, `v0.4.0` and so on, listed on the [releases page](https://github.com/IT-Kamianets/3d-unity-assetra/releases) with their changelog. Unity needs 6000.6 or newer.
+The versions are the tags `v0.3.0`, `v0.4.0` and so on, listed on the [releases page](https://github.com/IT-Kamianets/3d-unity-assetra/releases) with their changelog. Unity needs 6000.7 or newer.
 
 ## What it does
 
@@ -89,7 +89,7 @@ all); projects follow the same rule; models and collections are public to read a
 
 ## Status (v0.2.0)
 
-Compiles in Unity 6000.6.8f1; 18 edit-mode tests cover the sign-in requests, PKCE, `assetra.json`
+Compiles in Unity 6000.7.8f1; 18 edit-mode tests cover the sign-in requests, PKCE, `assetra.json`
 reading, the sync body and the path check. Not yet tried against the live API with a real Google
 sign-in. Open points:
 
